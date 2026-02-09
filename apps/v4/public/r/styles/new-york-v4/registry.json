@@ -717,6 +717,35 @@
       "type": "registry:ui"
     },
     {
+      "name": "stepper",
+      "type": "registry:ui",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york-v4/ui/stepper.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/new-york-v4/ui/stepper-item.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/new-york-v4/ui/step-indicator.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/new-york-v4/ui/step-label.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/new-york-v4/ui/step-connector.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "switch",
       "dependencies": [
         "radix-ui"
@@ -6056,6 +6085,63 @@
         }
       ],
       "type": "registry:example"
+    },
+    {
+      "name": "stepper-demo",
+      "type": "registry:example",
+      "registryDependencies": [
+        "stepper"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york-v4/examples/stepper-demo.tsx",
+          "type": "registry:example"
+        }
+      ]
+    },
+    {
+      "name": "stepper-vertical",
+      "type": "registry:example",
+      "registryDependencies": [
+        "stepper"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york-v4/examples/stepper-vertical.tsx",
+          "type": "registry:example"
+        }
+      ]
+    },
+    {
+      "name": "stepper-with-icons",
+      "type": "registry:example",
+      "registryDependencies": [
+        "stepper"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york-v4/examples/stepper-with-icons.tsx",
+          "type": "registry:example"
+        }
+      ]
+    },
+    {
+      "name": "stepper-registration-flow",
+      "type": "registry:example",
+      "registryDependencies": [
+        "stepper",
+        "button",
+        "input",
+        "label",
+        "select",
+        "checkbox"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york-v4/examples/stepper-registration-flow.tsx",
+          "type": "registry:example"
+        }
+      ]
     },
     {
       "name": "switch-demo",
